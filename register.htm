@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Military Community Rideshare Application</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Comprehensive information about the MCR application for service members.">
+    <meta name="keywords" content="Rideshare, Service Member, Volunteer">
+    <meta name="author" content="Juan Agostorobles">		
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css?family=Lato' rel='stylesheet'>
+	<link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet'>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body class="register">
+	<ul class="menu">
+		<li class="menu"><a href="index.htm">Home</a></li>
+        <li class="menu"><a href="ApplicationPrototype.htm">Application Prototype</a></li>
+        <li class="menu"><a href="marketingplan.htm">Marketing Plan</a></li>
+		<li class="menu"><a href="userguide.htm">User Guide</a></li>
+        <li class="menu active"><a href="register.htm">Register</a></li>
+		<li class="menu"><a href="donate.htm">Donate</a></li>
+        <li class="menu"><a href="about.htm">About MCR/ Contact Us</a></li>
+	</ul> 
+	<h1 onmouseover="style.color='#FF4500'" onmouseout="style.color='#FFFFFF'">Registration</h1><br>
+	<hr>
+	<br>
+	<form action="http://ss1.ciwcertified.com/cgi-bin/process.pl" method="post">
+        <label for="title">Installation:</label>
+        <input type="text" id="title" name="title" placeholder="Enter installation name"><br><br>
+
+        <fieldset>
+			<legend>Account Info:</legend>
+				<label for="First_Name">First Name:</label><br><br>
+					<input type="text" id="First_Name" name="First_name" value="John"><br>
+				<label for="Last_Name">Last Name:</label><br><br>
+					<input type="text" id="Last_Name" name="Last_tname" value="Hancock"><br>
+				<label for="Email_Address">Email Address:</label><br><br>
+					<input type="text" id="Email_Address" name="Email_Address" value="JohnHancock@gmail.com"><br>
+				<label for="Password">Password:</label><br><br>
+					<input type="text" id="Password" name="Password" value="Password123"><br>
+				<label for="Confirm_Password">Confirm Password:</label><br><br>
+					<input type="text" id="Confirm_Password" name="Confirm_Password" value="Password123"><br>
+			
+		</fieldset><br>
+		
+		<fieldset>
+            <legend>I am signing up as:</legend>
+				<input type="radio" id="Driver" name="I_am_signing_up_as" value="Driver">
+					<label for="Driver">Driver</label><br>
+				<input type="radio" id="Rider" name="I_am_signing_up_as" value="Rider">
+					<label for="Rider">Rider</label><br>
+				<input type="radio" id="Both" name="I_am_signing_up_as" value="Both">
+					<label for="Both">Both</label><br>
+        </fieldset><br>
+
+		<fieldset>
+			<legend>Contact Info:</legend>
+				<label for="Phone_number">Phone number:</label><br><br>
+					<input type="text" id="Phone_number" name="Phone_number" value="(123)456-789"><br>
+				<label>Preferred method of contact:</label><br>
+					<input type="checkbox" id="Email" name="Email" value="Email">
+						<label for="Email">Email</label><br>
+					<input type="checkbox" id="Phone" name="Phone" value="Phone">
+						<label for="Phone">Phone</label><br>
+					<input type="checkbox" id="Text" name="Text" value="Text">
+						<label for="Text">Text</label><br>
+		</fieldset><br>
+		
+		<fieldset>
+			<label>Terms and Legal:</label><br>
+				<input type="checkbox" id="Terms_of_Service" name="Terms_of_Service" value="Terms_of_Service">
+						<label for="Terms_of_Service">Terms of Service</label><br>
+					<input type="checkbox" id="Privacy_Policy_Agreement" name="Privacy_Policy_Agreement" value="Privacy_Policy_Agreement">
+						<label for="Privacy_Policy_Agreement">Privacy Policy Agreement</label><br>
+					<input type="checkbox" id="Background_Check" name="Background_Check" value="Background_Check">
+						<label for="Background_Check">Background Check (Drivers only)</label><br>
+						<p>***By creating an account, you agree to our Terms of Service, Privacy Policy, 
+						and, if volunteering as a driver, consent to a background check.***</p>
+		</fieldset>
+		
+        <fieldset>
+			<legend>Additional information</legend>
+				<textarea id="content" name="message" rows="20" cols="100"></textarea><br><br>
+
+					<input type="submit" value="Join MCR">
+					<input type="reset" value="Reset Form"><br><br
+		</fieldset>
+    </form>
+	
+	<br>
+	<hr>
+</body>
+</html>

@@ -1,0 +1,467 @@
+body {
+	background-color: #A6A9AD;
+	font-family: 'Open+Sans', sans-serif;
+	margin: 25px 75px 25px 75px;
+}
+h1 {
+	background-color: #FF8C00;
+	color: #FFFFFF;
+	text-align:center;
+	font-family: 'Lato', sans-serif;
+	font-size: 62px;
+	gradient
+}
+h2 {
+	background-color: #FF8C00;
+	color: #FFFFFF;
+	text-align:center;
+	font-family: 'Lato', sans-serif;
+	font-size: 32px;
+}
+p  {
+	font-family: 'Open+Sans', sans-serif;
+	font-size: 20px;
+}
+ul {
+	font-family: 'Open+Sans', sans-serif;
+	font-size: 20px;
+}
+span.boldtext {
+    font-weight: bold;
+}
+span.italictext {
+    font-style: italic;
+}
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 75%;
+}
+* {
+  box-sizing: border-box;
+}
+
+.column {
+  float: left;
+  width: 50%;
+  padding: 15px;
+}
+
+
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+} 
+ /* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 500px) {
+  .column {
+    width: 100%;
+  }
+} 
+ul.menu {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgba(255, 140, 0, 0.5); /* makes menu background a transparent orange*/ 
+}
+
+li.menu {
+  float: left;
+}
+
+li.menu a {
+  display: block;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* changes the menu color when hovering over it*/
+li.menu a:hover {
+  background-color: #FF4500;
+}
+.active {
+  background-color: #FF4500;
+}
+ /* Add a gray right border to all list items, except the last item (last-child) */
+li.menu {
+  border-right: 1px solid #bbb;
+}
+
+li.menu:last-child {
+  border-right: none;
+} 
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid black; 
+}
+
+th, td {
+	padding: 15px;
+	text-align: left;
+	background-color: #818589;
+}
+
+th {
+	text-align: center;
+	vertical-align: middle
+}
+
+td {
+	text-align: left;
+	vertical-align: middle
+}
+
+fieldset {
+    border: 2px solid #FF8C00; 
+    padding: 10px; 
+    margin: 20px; 
+    border-radius: 5px; 
+}
+
+/*home page section*/
+body.homepage {
+    margin: 25px 75px;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    min-height: 100vh; 
+
+    /* background with overlay */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('Images/Image1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* transparent headers*/
+body.homepage h1 {
+    background-color: rgba(255, 140, 0, 0.5); /* semi-transparent orange */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+body.homepage h2 {
+    background-color: rgba(255, 140, 0, 0.4); /* slightly lighter */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.get-started-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 20vh; /* adjusts vertical space */
+    width: 100%;
+    text-align: center;
+}
+
+.get-started-btn {
+    background-color: rgba(255, 140, 0, 0.8);
+    color: white;
+    padding: 14px 30px;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.get-started-btn:hover {
+    background-color: rgba(255, 140, 0, 1);
+    transform: scale(1.05);
+}
+
+/* Ensure .content takes full width */
+.content {
+    position: relative;
+    z-index: 2; /* stays above overlay */
+    text-align: center; /* center text horizontally */
+    padding-top: 5vh;  /* pushes content down */
+}
+
+/*applicationprotocol section*/
+body.applicationprototype {
+    margin: 25px 75px;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    min-height: 100vh; /* ensure full screen height */
+
+    /* background with overlay*/
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('Images/Image2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Transparent headers*/
+body.applicationprototype h1 {
+    background-color: rgba(255, 140, 0, 0.5); /* semi-transparent orange */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+body.applicationprototype h2 {
+    background-color: rgba(255, 140, 0, 0.4); /* slightly lighter */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.two-columns {
+    column-count: 2;         /* Number of columns */
+    column-gap: 40px;        /* Space between columns */
+    column-rule: 1px solid #ccc; /* Optional line between columns */
+    padding: 20px;
+}
+
+/* marketing plan section*/
+body.marketingplan {
+    margin: 25px 75px;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    min-height: 100vh; /* ensure full screen height */
+
+    /* background with overlay */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('Images/Image3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* transparent headers*/
+body.marketingplan h1 {
+    background-color: rgba(255, 140, 0, 0.5); /* semi-transparent orange */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+body.marketingplan h2 {
+    background-color: rgba(255, 140, 0, 0.4); /* slightly lighter */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+/* Marketing poster section */
+.posters {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.posters h2 {
+  color: white; 
+  margin-bottom: 20px;
+}
+
+
+.poster {
+  background: rgba(255,255,255,0.05); /* subtle background */
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+/*styling */
+.poster img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+/* Caption styling */
+.poster figcaption {
+  color: white;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.donate-now-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 5vh; /* adjusts vertical space */
+    width: 100%;
+    text-align: center;
+}
+
+.donate-now-btn {
+    background-color: rgba(255, 140, 0, 0.8);
+    color: white;
+    padding: 14px 30px;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.donate-now-btn:hover {
+    background-color: rgba(255, 140, 0, 1);
+    transform: scale(1.05);
+}
+
+/*user guide section*/
+body.userguide {
+    margin: 25px 75px;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    min-height: 100vh; /* ensure full screen height */
+
+    /*background with overlay */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        url('Images/image4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/*transparent headers*/
+body.userguide h1 {
+    background-color: rgba(255, 140, 0, 0.5); /* semi-transparent orange */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+body.userguide h2 {
+    background-color: rgba(255, 140, 0, 0.4); /* slightly lighter */
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+	font-size: 24px;
+}
+
+body.userguide p {
+	color: white;
+	font-size: 20px;
+}
+
+.three-columns {
+    column-count: 3;         /* Number of columns */
+    column-gap: 30px;        /* Space between columns */
+    column-rule: 1px solid #ccc; /* Optional line between columns */
+    padding: 20px;
+}
+
+.column-break {
+    break-after: column; /* Forces a new column to start here */
+}
+
+/* register section*/
+body.register {
+    margin: 25px 75px;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    min-height: 100vh; /* ensure full screen height */
+
+    /*background with overlay*/
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('Images/register.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Donate section*/
+body.donate {
+    margin: 25px 75px;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    min-height: 100vh; /* ensure full screen height */
+
+    /* background with overlay*/
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('Images/donate.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+	
+.donate-section {
+  background: rgba(255, 140, 0, 0.1); /* subtle orange tint */
+  padding: 40px;
+  border-radius: 8px;
+  text-align: center;
+  color: white;
+}
+
+.donate-section h2 {
+  background-color: rgba(255, 140, 0, 0.7);
+  padding: 12px 20px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.donate-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 500px;
+  text-align: left;
+}
+
+.donate-section li {
+  margin: 8px 0;
+}
+
+.donate-buttons {
+  margin-top: 20px;
+}
+
+.donate-btn {
+  background: #FF8C00;
+  color: white;
+  padding: 12px 20px;
+  margin: 6px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.donate-btn:hover {
+  background: #e67e00;
+  transform: translateY(-2px);
+}
+
+.donate-footer {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
